@@ -43,3 +43,14 @@ python compute\_area\_gap.py
 
 python run\_all.py --seed 2026 --k 10 --beta 1.0 --sigma 1.0
 
+### 5\. Hull vs Box abstract-domain area comparison
+
+python run\_hull\_box\_experiment.py --data-dir evaluation\_outputs
+
+Outputs:
+- `hull_box_area_results.csv`: per-program metrics for hull-input path (method 1) and box-input path (method 2)
+- `hull_box_area_summary.json`:
+  - deterministic input metrics (`input_hull_area`, `input_box_area`, `input_abs_area_gap`)
+  - output statistics across programs (`method1_output_hull_area_*`, `method2_output_hull_area_*`, `output_abs_area_gap_*`)
+
+
